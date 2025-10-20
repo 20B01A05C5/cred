@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+}
+
+/*body {
+  background: linear-gradient(to bottom, #b0a8a8, #dfd6d6);
+  color: rgb(19, 16, 16);
+  height: 100vh;
+  overflow: hidden;
+}*/
+.bg-container {
+  position: relative;
+  height: 100vh;
+
+
+
+}
+
+.bg-video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/*header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}*/
+
+.logo {
+  display: flex;
+  justify-content: flex-start;
+  align-items: left;
+
+}
+
+.logo img {
+  height: 40px;
+}
+
+.logo span {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+
+  justify-content: flex-start;
+  align-items: right;
+}
+
+.svalbard-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  height: 50px;
+  width: 300px;
+  position: relative;
+  left: 700px;
+  top: 20px;
+}
+
+.menu-icon {
+  font-size: 60px;
+  color: white;
+  position: relative;
+  left: 700px;
+  top: 5px;
+
+}
+
+.hero {
+  display: flex;
+
+  align-items: center;
+  height: calc(100vh - 80px);
+  padding: 0 50px;
+  background-image: url('background-abstract.png');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  line-height: 1.2;
+  text-align: center;
+  left: 500px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-top: 20px;
+  max-width: 400px;
+  text-align: center;
+}
+
+.m1 {
+  position: relative;
+  left: -150px;
+  top: 0px;
+}
+
+.theater {
+  position: relative;
+  text-align: center;
+  top: 0px;
+  left: 0px;
+  font-size: 500%;
+  background-size: cover;
+}
+
+.theater span {
+  color: rgb(51, 51, 51);
+  transition: color 0.5s ease;
+}
+
+.scrolled.theater span {
+  color: rgb(255, 255, 255)
+}
+
+.cinema {
+  font-size: 24px;
+  text-align: center;
+  font-weight: bold;
+  background-color: black;
+  height: 320vh;
+  font-size: large;
+  background-size: cover;
+
+}
+
+#EVERYONE {
+  color: aliceblue;
+  position: relative;
+}
